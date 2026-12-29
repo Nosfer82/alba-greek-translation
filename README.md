@@ -5,7 +5,7 @@
 *English version below ↓*
 
 > [!WARNING]
-> **Δοκιμαστική έκδοση (beta).** Η μετάφραση έγινε με τεχνητή νοημοσύνη (AI) και πέρασε από δεύτερο έλεγχο, αλλά δεν έχει ελεγχθεί μέσα σε ολόκληρο το παιχνίδι. Αν βρεις λάθος, [ανέφερέ το](#-αναφορά-προβλημάτων).
+> Η μετάφραση έγινε με τεχνητή νοημοσύνη (AI) και πέρασε από δεύτερο έλεγχο, αλλά δεν έχει ελεγχθεί μέσα σε ολόκληρο το παιχνίδι. Αν βρεις λάθος, [ανέφερέ το](#-αναφορά-προβλημάτων).
 
 ## 📸 Στιγμιότυπα
 
@@ -64,7 +64,7 @@
 An unofficial, free **Greek translation** for **Alba: A Wildlife Adventure** (Windows, Steam). It adds **Greek as a separate language** in the game's menu, with Greek letters that suit the game's style. It changes no game file, and all other languages stay as they were.
 
 > [!WARNING]
-> **Beta.** The translation was made with AI and went through a second proofreading pass, but it has not been checked through the whole game. Please [report mistakes](#-reporting-issues).
+> The translation was made with AI and went through a second proofreading pass, but it has not been checked through the whole game. Please [report mistakes](#-reporting-issues).
 
 **Screenshots:** see [the gallery above](#-στιγμιότυπα). Some texts in them have been corrected since.
 
