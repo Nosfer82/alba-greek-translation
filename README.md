@@ -4,8 +4,8 @@
 
 *English version below ↓*
 
-> [!WARNING]
-> Η μετάφραση έγινε με τεχνητή νοημοσύνη (AI) και πέρασε από δεύτερο έλεγχο, αλλά δεν έχει ελεγχθεί μέσα σε ολόκληρο το παιχνίδι. Αν βρεις λάθος, [ανέφερέ το](#-αναφορά-προβλημάτων).
+> [!NOTE]
+> Η μετάφραση έγινε με τεχνητή νοημοσύνη (AI) και πέρασε από δεύτερο έλεγχο. Αν βρεις κάποιο bug ή λάθος, [επικοινώνησε μαζί μου](#-αναφορά-προβλημάτων).
 
 ## 📸 Στιγμιότυπα
 
@@ -44,7 +44,6 @@
 
 ## ⚠️ Γνωστά προβλήματα
 
-- **Δεν έχουν ελεγχθεί ακόμα όλες οι οθόνες** μέσα στο παιχνίδι, όπως ο οδηγός ζώων, ο χάρτης, το κινητό και η εφημερίδα.
 - **Μεγάλα κείμενα:** κάποιες ελληνικές φράσεις είναι μεγαλύτερες και μπορεί να φαίνονται μικρότερες.
 - **Γένη:** κάποιοι χαρακτήρες μπορεί να μιλούν σε λάθος γένος.
 - **Εικόνες:** πινακίδες και αφίσες που είναι εικόνες μένουν όπως στο πρωτότυπο.
@@ -63,8 +62,8 @@
 
 An unofficial, free **Greek translation** for **Alba: A Wildlife Adventure** (Windows, Steam). It adds **Greek as a separate language** in the game's menu, with Greek letters that suit the game's style. It changes no game file, and all other languages stay as they were.
 
-> [!WARNING]
-> The translation was made with AI and went through a second proofreading pass, but it has not been checked through the whole game. Please [report mistakes](#-reporting-issues).
+> [!NOTE]
+> The translation was made with AI and went through a second proofreading pass. If you find a bug or a mistake, please [get in touch](#-reporting-issues).
 
 **Screenshots:** see [the gallery above](#-στιγμιότυπα). Some texts in them have been corrected since.
 
@@ -82,7 +81,7 @@ The `.zip` includes [BepInEx](https://github.com/BepInEx/BepInEx), the program t
 - Close the game and delete the folder `BepInEx\plugins\AlbaGreek`. The game goes back to English.
 - If you have no other mods, also delete the `BepInEx` folder and the files `winhttp.dll`, `doorstop_config.ini` and `.doorstop_version`.
 
-**Known problems:** not every screen has been checked in the game yet (wildlife guide, map, phone, newspaper); some long phrases may appear smaller; a few characters may speak in the wrong grammatical gender; signs and posters that are pictures are not translated. Scientific names are left as they are.
+**Known problems:** some long phrases may appear smaller; a few characters may speak in the wrong grammatical gender; signs and posters that are pictures are not translated. Scientific names are left as they are.
 
 ### 🐞 Reporting issues
 Open an **[Issue](../../issues)** with the text you saw, where you saw it and what it should say. A screenshot helps a lot. If Greek does not appear at all, please attach `BepInEx\LogOutput.log`.
